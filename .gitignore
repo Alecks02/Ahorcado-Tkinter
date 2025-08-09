@@ -1,0 +1,9 @@
+# Ignorar entorno virtual (estas carpetas las genera Python)
+Include/
+Lib/
+Scripts/
+pyvenv
+
+# Ignorar caché de Python
+__pycache__/
+*.pyc
